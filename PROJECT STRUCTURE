@@ -1,0 +1,18 @@
+customer-feedback-ai/
+├─ data/
+│  ├─ raw/                   # raw dataset(s)
+│  └─ cleaned/               # cleaned dataset CSV(s)
+├─ notebooks/
+│  ├─ 01_data_preprocessing.ipynb
+│  ├─ 02_sentiment_training.ipynb
+│  ├─ 03_summarization.ipynb
+│  └─ 04_insights_forecasting.ipynb
+├─ models/
+│  ├─ transformer_model/     # HuggingFace saved model folder
+│  └─ sentiment_model.pkl    # fallback TF-IDF + LogReg saved model (for quick load in Flask/Streamlit)
+├─ app/
+│  ├─ streamlit_app.py
+│  └─ flask_app.py           # optional
+├─ requirements.txt
+├─ README.md
+└─ AI_insights_report.pdf    # final visualizations + insights
